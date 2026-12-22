@@ -24,6 +24,7 @@
                 <li><a href="construccion.html">Construcción</a></li>
                 <li><a href="ti.html" class="active">TI & ISO</a></li>
                 <li><a href="agronomia.html">Agronomía</a></li>
+                <li><a href="#proyectos-tech">Portafolio TI</a></li>
                 <li><a href="index.html#contacto" class="btn">Iniciar Proyecto</a></li>
             </ul>
         </div>
@@ -33,10 +34,10 @@
         <div class="hero-content">
             <span class="badge">Estilo Tech • Software, Automatización e ISO</span>
             <h1>Escalabilidad digital, automatización inteligente y cumplimiento normativo</h1>
-            <p>Dirigido por el Ing. de Sistemas Oshiro Orbezo Rosas. Experiencia en automatizaciones, soporte TI para educación online y creador de productos digitales propios.</p>
+            <p>Dirigido por el Ing. de Sistemas Oshiro Orbezo Rosas. Construimos plataformas SaaS, aplicaciones móviles con IA, sistemas POS en red local y automatizaciones corporativas de alto impacto.</p>
             <div class="hero-actions">
                 <a href="https://wa.me/51907079538?text=Hola%20Ing.%20Oshiro%2C%20quiero%20consultar%20sobre%20servicios%20de%20TI%2C%20desarrollo%20o%20ISO." target="_blank" class="btn">Hablar con el Ing. Oshiro</a>
-                <a href="#proyectos-tech" class="btn btn-outline">Ver Apps y Proyectos</a>
+                <a href="#proyectos-tech" class="btn btn-outline">Ver Portafolio de Proyectos</a>
             </div>
         </div>
     </section>
@@ -45,17 +46,17 @@
         <div class="container">
             <div class="section-header reveal">
                 <h2>Soluciones Tecnológicas y Auditoría</h2>
-                <p>Modernizamos procesos operativos con código a medida y estándares internacionales.</p>
+                <p>Modernizamos procesos operativos con código a medida, automatización 24/7 y estándares internacionales.</p>
             </div>
             <div class="grid-3">
                 <div class="card service-card reveal">
                     <div>
-                        <h3>Desarrollo Web y Mobile</h3>
-                        <p>Aplicaciones rápidas, escalables y orientadas a la experiencia de usuario.</p>
+                        <h3>Desarrollo Web, SaaS y Mobile</h3>
+                        <p>Aplicaciones rápidas, seguras y escalables diseñadas para resolver problemas reales de negocio.</p>
                         <ul class="service-list">
-                            <li>Plataformas y páginas web a medida</li>
-                            <li>Aplicaciones móviles (Android / iOS)</li>
-                            <li>Sistemas de gestión interna y SaaS</li>
+                            <li>Plataformas SaaS multi-tenant y sistemas web</li>
+                            <li>Aplicaciones móviles Android / iOS (Flutter & React Native)</li>
+                            <li>Sistemas de gestión en red local (LAN) y tiempo real</li>
                             <li>Integración de Inteligencia Artificial y APIs</li>
                         </ul>
                     </div>
@@ -63,13 +64,13 @@
 
                 <div class="card service-card reveal">
                     <div>
-                        <h3>Automatizaciones y Soporte TI</h3>
-                        <p>Elimina tareas manuales repetitivas y asegura la continuidad de tu empresa.</p>
+                        <h3>Automatizaciones, RPA y Soporte TI</h3>
+                        <p>Elimina tareas manuales repetitivas y asegura la continuidad operativa de tu empresa.</p>
                         <ul class="service-list">
-                            <li>Automatización de flujos de trabajo</li>
-                            <li>Soporte TI para empresas de educación online</li>
-                            <li>Capacitaciones tecnológicas a equipos</li>
-                            <li>Optimización de herramientas digitales</li>
+                            <li>Bots de automatización (Playwright, Python, UiPath RPA)</li>
+                            <li>Integración de correo, Webex, Google Workspace y SQL</li>
+                            <li>Soporte TI especializado para educación online</li>
+                            <li>Capacitaciones tecnológicas y herramientas internas</li>
                         </ul>
                     </div>
                 </div>
@@ -77,12 +78,12 @@
                 <div class="card service-card reveal">
                     <div>
                         <h3>Auditoría Normas ISO</h3>
-                        <p>Preparamos y auditamos tu organización bajo normativas de calidad y seguridad.</p>
+                        <p>Preparamos y auditamos tu organización bajo normativas internacionales de calidad y seguridad.</p>
                         <ul class="service-list">
                             <li>Auditoría ISO 27001 (Seguridad de la Información)</li>
                             <li>Auditoría ISO 9001 (Gestión de Calidad)</li>
-                            <li>Diagnóstico de brechas y riesgos</li>
-                            <li>Documentación y control de procesos</li>
+                            <li>Diagnóstico de brechas, riesgos y hardening</li>
+                            <li>Documentación, trazabilidad y control de procesos</li>
                         </ul>
                     </div>
                 </div>
@@ -93,52 +94,188 @@
     <section id="proyectos-tech">
         <div class="container">
             <div class="section-header reveal">
-                <h2>Productos Digitales y Proyectos Desarrollados</h2>
-                <p>Soluciones reales construidas bajo nuestra dirección tecnológica (listas para incluir capturas y demos en video).</p>
+                <h2>Productos Digitales y Casos de Éxito</h2>
+                <p>Proyectos reales en producción, código abierto en GitHub y automatizaciones empresariales desarrolladas por nuestra división TI.</p>
             </div>
-            <div class="grid-3">
-                <div class="card media-card reveal">
-                    <div class="media-placeholder">
-                        <strong>📱 Captura / Video Demo</strong>
-                        <span>(img/fitnesscontrol.png)</span>
+
+            <div class="project-filters reveal" role="tablist" aria-label="Filtrar proyectos por categoría">
+                <button class="filter-btn active" data-filter="all" type="button">Todos (8)</button>
+                <button class="filter-btn" data-filter="saas" type="button">SaaS & Sistemas Web</button>
+                <button class="filter-btn" data-filter="mobile" type="button">Apps Móviles & IA</button>
+                <button class="filter-btn" data-filter="automation" type="button">Automatización & RPA</button>
+            </div>
+
+            <div class="grid-3 projects-grid">
+
+                <!-- 1. FitnessControl -->
+                <article class="card project-card reveal" data-category="saas">
+                    <div class="project-banner banner-saas">
+                        <span class="project-status status-prod">En Producción • SaaS</span>
+                        <div class="project-icon-lg" aria-hidden="true">🏋️</div>
                     </div>
-                    <div class="media-body">
-                        <div class="founder-role">Aplicación / Sistema</div>
+                    <div class="project-body">
+                        <div class="founder-role">Plataforma SaaS Multi-Tenant</div>
                         <h3>FitnessControl</h3>
-                        <p>Plataforma orientada al seguimiento, control y gestión integral de rutinas y progreso físico.</p>
+                        <p>Sistema integral para gimnasios y cadenas de sucursales: control de socios, membresías, reservas de clases, caja, inventario de equipos por código de barras y asistencia QR con validación GPS.</p>
+                        <div class="tech-tags">
+                            <span>NestJS</span><span>React + Vite</span><span>Flutter</span><span>PostgreSQL</span><span>Supabase</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://wa.me/51907079538?text=Hola%20Ing.%20Oshiro%2C%20deseo%20una%20demo%20de%20FitnessControl%20para%20mi%20negocio." target="_blank" class="btn btn-sm">Solicitar Demo</a>
+                        </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="card media-card reveal">
-                    <div class="media-placeholder">
-                        <strong>⚡ Captura / Video Demo</strong>
-                        <span>(img/mylifeos.png)</span>
+                <!-- 2. SoftRestaurant -->
+                <article class="card project-card reveal" data-category="saas">
+                    <div class="project-banner banner-web">
+                        <span class="project-status status-open">Open Source • GitHub</span>
+                        <div class="project-icon-lg" aria-hidden="true">🍽️</div>
                     </div>
-                    <div class="media-body">
-                        <div class="founder-role">Productividad Digital</div>
+                    <div class="project-body">
+                        <div class="founder-role">Sistema POS & Cocina KDS (LAN)</div>
+                        <h3>SoftRestaurant</h3>
+                        <p>Monolito modular para restaurantes diseñado para operar en red local sin depender de internet: toma de pedidos en salón/QR, pantalla KDS en tiempo real, caja, inventario por recetas e impresión térmica ESC/POS.</p>
+                        <div class="tech-tags">
+                            <span>React PWA</span><span>Node.js</span><span>Prisma</span><span>Socket.io</span><span>Docker</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Oshiro20/SoftRestaurant" target="_blank" rel="noopener" class="btn btn-sm">Ver en GitHub</a>
+                            <a href="https://wa.me/51907079538?text=Hola%20Ing.%20Oshiro%2C%20me%20interesa%20implementar%20SoftRestaurant." target="_blank" class="btn btn-outline btn-sm">Cotizar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. MyLifeOS -->
+                <article class="card project-card reveal" data-category="mobile">
+                    <div class="project-banner banner-mobile">
+                        <span class="project-status status-open">Open Source • GitHub</span>
+                        <div class="project-icon-lg" aria-hidden="true">⚡</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="founder-role">App Móvil • Productividad & IA</div>
                         <h3>MyLifeOS</h3>
-                        <p>Sistema integral de organización personal, metas y flujos diarios de productividad.</p>
+                        <p>Sistema operativo personal en Flutter que integra gestión de armario, cocina, FoodCoach con IA, finanzas personales y respaldo cifrado en la nube con sincronización binaria optimizada.</p>
+                        <div class="tech-tags">
+                            <span>Flutter</span><span>Dart</span><span>IA Generativa</span><span>Cloud Vault</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Oshiro20/MyLifeOS" target="_blank" rel="noopener" class="btn btn-sm">Ver en GitHub</a>
+                        </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="card media-card reveal">
-                    <div class="media-placeholder">
-                        <strong>🤖 Captura / Video Demo</strong>
-                        <span>(img/walletai.png)</span>
+                <!-- 4. WalletAI + Backend -->
+                <article class="card project-card reveal" data-category="mobile">
+                    <div class="project-banner banner-ai">
+                        <span class="project-status status-open">Open Source • GitHub</span>
+                        <div class="project-icon-lg" aria-hidden="true">🤖</div>
                     </div>
-                    <div class="media-body">
-                        <div class="founder-role">Finanzas + IA</div>
-                        <h3>WalletAI</h3>
-                        <p>Aplicación inteligente para control financiero personal impulsada con análisis automatizado.</p>
+                    <div class="project-body">
+                        <div class="founder-role">Finanzas Personales + Backend IA</div>
+                        <h3>WalletAI & AI Cloud Backend</h3>
+                        <p>App móvil financiera conectada a un backend propio multi-proveedor de IA (Gemini, Mistral, Cloudflare AI, OpenRouter) con fallback automático, lectura de comprobantes y bóveda PostgreSQL.</p>
+                        <div class="tech-tags">
+                            <span>Flutter</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Multi-LLM</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Oshiro20/WalletAI" target="_blank" rel="noopener" class="btn btn-sm">App GitHub</a>
+                            <a href="https://github.com/Oshiro20/aplicativo-gastos-backend" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Backend</a>
+                        </div>
                     </div>
+                </article>
+
+                <!-- 5. CommandCenter Webex -->
+                <article class="card project-card reveal" data-category="automation">
+                    <div class="project-banner banner-auto">
+                        <span class="project-status status-enterprise">Caso de Éxito • Privado</span>
+                        <div class="project-icon-lg" aria-hidden="true">🛰️</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="founder-role">Automatización Empresarial 24/7</div>
+                        <h3>CommandCenter de Sesiones Online</h3>
+                        <p>Plataforma de orquestación para educación online: control automático de asistencias, apertura/cierre de salas Webex, descarga y auditoría de grabaciones, cruce con SQL Server y alertas por Telegram.</p>
+                        <div class="tech-tags">
+                            <span>FastAPI</span><span>React</span><span>Playwright</span><span>SQL Server</span><span>Webex API</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://wa.me/51907079538?text=Hola%20Ing.%20Oshiro%2C%20quiero%20automatizar%20procesos%20operativos%20como%20su%20CommandCenter." target="_blank" class="btn btn-sm">Cotizar Similar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. Suite Corporativa RPA & Audio -->
+                <article class="card project-card reveal" data-category="automation">
+                    <div class="project-banner banner-auto">
+                        <span class="project-status status-enterprise">Caso de Éxito • Privado</span>
+                        <div class="project-icon-lg" aria-hidden="true">⚙️</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="founder-role">Bots de Correo, Telefonía 3CX & RPA</div>
+                        <h3>Suite de Automatización Corporativa</h3>
+                        <p>Ecosistema de bots empresariales: clasificador inteligente de correos Gmail con agendamiento automático, auditor de central telefónica 3CX con transcripción de audio, app de escritorio Electron y flujos UiPath RPA.</p>
+                        <div class="tech-tags">
+                            <span>Python</span><span>Electron + TS</span><span>Gmail API</span><span>UiPath RPA</span><span>3CX</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://wa.me/51907079538?text=Hola%20Ing.%20Oshiro%2C%20me%20interesa%20automatizar%20correos%2C%20reportes%20o%20procesos%20RPA." target="_blank" class="btn btn-sm">Solicitar Diagnóstico</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. TVStreamApp -->
+                <article class="card project-card reveal" data-category="mobile">
+                    <div class="project-banner banner-mobile">
+                        <span class="project-status status-open">Open Source • GitHub</span>
+                        <div class="project-icon-lg" aria-hidden="true">📺</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="founder-role">App Móvil Multiplataforma</div>
+                        <h3>TVStreamApp</h3>
+                        <p>Aplicación móvil de streaming desarrollada con React Native y Expo: reproductor integrado, búsqueda instantánea de canales, favoritos persistentes y gestión de perfiles de usuario.</p>
+                        <div class="tech-tags">
+                            <span>React Native</span><span>Expo 54</span><span>React Navigation</span><span>Expo AV</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Oshiro20/TVStreamApp" target="_blank" rel="noopener" class="btn btn-sm">Ver en GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. Autodesk Clean Remover -->
+                <article class="card project-card reveal" data-category="automation">
+                    <div class="project-banner banner-util">
+                        <span class="project-status status-open">Open Source • GitHub</span>
+                        <div class="project-icon-lg" aria-hidden="true">🛠️</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="founder-role">Utilidad de Soporte TI Windows</div>
+                        <h3>Autodesk Clean Remover</h3>
+                        <p>Herramienta automatizada para soporte técnico que elimina instalaciones corruptas, licencias bloqueadas y residuos de software Autodesk (AutoCAD, Revit, Civil 3D) protegiendo los archivos del usuario.</p>
+                        <div class="tech-tags">
+                            <span>Windows Batch</span><span>Soporte TI</span><span>Automatización</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/Oshiro20/autodesk-clean-remover" target="_blank" rel="noopener" class="btn btn-sm">Ver en GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="github-callout reveal">
+                <div>
+                    <h3>¿Quieres revisar más código y arquitectura?</h3>
+                    <p>Explora todos nuestros repositorios públicos y documentación técnica directamente en GitHub.</p>
                 </div>
+                <a href="https://github.com/Oshiro20" target="_blank" rel="noopener" class="btn">Ver GitHub (@Oshiro20)</a>
             </div>
         </div>
     </section>
 
     <div class="cta-banner">
         <h2>¿Quieres automatizar tu negocio, lanzar una app o auditar bajo ISO?</h2>
-        <p>Conversemos hoy mismo para diseñar tu arquitectura tecnológica.</p>
+        <p>Conversemos hoy mismo para diseñar tu arquitectura tecnológica y llevar tu proyecto a producción.</p>
         <a href="https://wa.me/51907079538?text=Hola%20Ing.%20Oshiro%2C%20me%20interesa%20una%20consultor%C3%ADa%20de%20TI." target="_blank" class="btn">Agendar diagnóstico TI</a>
     </div>
 

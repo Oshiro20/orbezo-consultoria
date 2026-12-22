@@ -48,4 +48,26 @@ document.addEventListener('DOMContentLoaded', () => {
             window.open(`https://wa.me/51907079538?text=${textoWhatsApp}`, '_blank');
         });
     }
+
+    // 5. Filtro interactivo de proyectos TI (ti.html)
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+    if (filterButtons.length && projectCards.length) {
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const selected = btn.getAttribute('data-filter');
+                projectCards.forEach(card => {
+                    const cat = card.getAttribute('data-category');
+                    if (selected === 'all' || cat === selected) {
+                        card.classList.remove('hidden');
+                        card.classList.add('visible');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    }
 });
